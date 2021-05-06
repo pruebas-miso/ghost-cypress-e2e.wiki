@@ -1,6 +1,6 @@
 ## Escenarios de Pruebas E2E
 
-| Id           | Nombre          | Resumen             | Detalla | Revisa |
-| ------------ | --------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ | ------- | ------ |
-| [HU01](HU01) | Consultar catálogo de álbumes                       | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan       | Joan Blanco        | Camilo Perafán       |
-| [HU02](HU02) | Consultar la información detallada de un álbum      | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él                | Joan Blanco         | Pedro Guillen       |
+| Id           | Funcionalidad| Detalle | Owner| 
+| ------------ | --------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ | ------- | 
+| [E2E01](E2E01) | Posts   | Crear y validar la creacion de un post| Joan Blanco        | 
+| [E2E02](E2E02) | Pages  | Crear y validar la creacion de una pagina    | Joan Blanco         | 
