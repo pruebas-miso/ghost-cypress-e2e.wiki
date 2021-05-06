@@ -1,4 +1,5 @@
 ### Menú
 
-- [Lanzamiento de la iteración 1](Lanzamiento-Iteración-1)
-- [Historias de usuario](Historias_de_usuario)
+- [Equipo](Equipo)
+- [20 escenarios de pruebas](20 escenarios de pruebas)
+- [Pros y Contras de las herramientas](Pros y Contras de las herramientas)
