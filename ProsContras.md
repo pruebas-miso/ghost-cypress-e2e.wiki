@@ -8,7 +8,7 @@
 | 4| |
 
 
-## Contras
+## Contras Cypress
 
 | Contra| Detalle|
 | ------ | -------------------- |
@@ -21,8 +21,9 @@
 | 3| La ejecucion de pruebas E2E vs sistemas que no estan en un ambiente estable (en este caso GHOST, por estar en un servidor local) no es recomendable ya que se tiene como finalidad probar la integracion con otros sistemas o servicios |
 
 
+## Contras KRAKEN
 
-| Contras-KRAKEN| Detalle|
+| Contras| Detalle|
 | ------ | -------------------- |
 | 1| En cypress no sé maneja bien el tiempo de interaccion con los objectos del sistema bajo pruebas y la ejecucion es demasiado lenta|
 | 2| La documentacion y ejemplos en el sitio web de la herramienta son raquiticamente inutiles e imposible de entender para la ejecucion de pruebas en un proyecto de la vida real. |
