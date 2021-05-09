@@ -12,3 +12,8 @@
 | [E2E08](E2E08) | Post  | Hacer login, seleccionar Post en navegación , click en post editado , seleccionar Unpublish Post, validación de que quedo en draft el Post     | Camilo P        | 
 | [E2E09](E2E09) | Post  | Hacer login, seleccionar Post en navegación , click en post despublicado , ver su preview    | Camilo P        |
 | [E2E10](E2E10) | Post  | Hacer login, seleccionar Post en navegación , click en post despublicado , click en settings del Post, eliminar Post, Validación de que ya no existe el Post    | Camilo P        |  
+| [E2E11](E2E11) | Members| Validar la creación de un _member_| Roberto Carreño      | 
+| [E2E12](E2E12) | Members| Validar la edición de un _member_| Roberto Carreño      | 
+| [E2E13](E2E13) | Members| Validar la eliminación de un _member_| Roberto Carreño      | 
+| [E2E14](E2E14) | Members| Validar la creación de un _member_ sin correo electrónico| Roberto Carreño      | 
+| [E2E15](E2E15) | Members| Validar la búsqueda de un _member_| Roberto Carreño      | 
