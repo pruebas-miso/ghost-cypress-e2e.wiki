@@ -4,8 +4,9 @@
 | ------ | -------------------- |
 | 1| Cypress es una herramienta que ya tiene un build in para manejo del DOM y permite hacer pruebas fáciles en una UI |
 | 2| Con Cypress se cuenta con herramientas para registro de pruebas, screenshots y videos que permiten efectuar una mejor revisión de casos |
-| 3| |
-| 4| |
+| 3| La herramienta cuenta con muchos buenos ejemplos en su pagina para el uso de ellos|
+| 4| La documentacion menciona muchos tipos de posibles integracion para sistemas de CI/CD |
+| 5| Es una herramienta que se encuentra en uso en companias de gran renombre y donde las usan constantemente para sus deployments a produccion|
 
 
 ## Contras Cypress
