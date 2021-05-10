@@ -1,0 +1,1 @@
+##Aqui los resultados de las pruebas de las diferentes funcionalidades de la aplicacion GHOST
