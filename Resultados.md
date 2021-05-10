@@ -6,3 +6,6 @@
 
 ## Posts
 ![](https://github.com/pruebas-miso/ghost-cypress-e2e/blob/main/wiki-assets/post-functionality-passed-scenarios.PNG)
+
+## Members
+![](https://github.com/pruebas-miso/ghost-cypress-e2e/blob/main/wiki-assets/members-functionality-passed-scenarios.PNG)
