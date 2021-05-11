@@ -17,3 +17,8 @@
 | [E2E13](E2E13) | Members| Validar la eliminación de un _member_| Roberto | 
 | [E2E14](E2E14) | Members| Validar la creación de un _member_ sin correo electrónico| Roberto | 
 | [E2E15](E2E15) | Members| Validar la búsqueda de un _member_| Roberto | 
+| [E2E16](E2E16) | Pages| Validar la creación de un _page_| Joan Blanco| 
+| [E2E17](E2E17) | Pages| Validar la edición del título de un _page_| Joan Blanco| 
+| [E2E18](E2E18) | Pages| Validar la eliminación de un _page_| Joan Blanco| 
+| [E2E19](E2E19) | Pages| Validar la edición del texto de un _page_| Joan Blanco| 
+| [E2E20](E2E20) | Pages| Validar el agendamiento de un _page_| Joan Blanco| 
